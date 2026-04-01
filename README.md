@@ -26,27 +26,27 @@
 
 ## 🛠️ Tech Stack
 
-### Languages
+**Languages**
 <div>
   <img src="https://skillicons.dev/icons?i=python,java,c,cpp,matlab" />
 </div>
 
-### AI / ML / Data
+**AI / ML / Data**
 <div>
   <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn" />
-  <br/>
+  &nbsp;
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
   <img src="https://img.shields.io/badge/NLTK-154f3c?style=for-the-badge&logoColor=white" />
 </div>
 
-### MLOps & DevOps
+**MLOps & DevOps**
 <div>
   <img src="https://skillicons.dev/icons?i=docker,githubactions,fastapi,git,prometheus,grafana" />
 </div>
 
-### Web & Databases
+**Web & Databases**
 <div>
   <img src="https://skillicons.dev/icons?i=html,css,js,mysql,cassandra" />
-  <br/>
+  &nbsp;
   <img src="https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white" />
 </div>
