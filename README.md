@@ -17,10 +17,8 @@
 
 - 🎓 MSc student in **Computer Science – Artificial Intelligence** @ University of Bari Aldo Moro
 - 🔬 **Research Assistant** at the Department of Computer Science, UniBA — working on **MLOps** and certification of AI/ML models as medical devices (**SaMD**, MDR compliance)
-- 📄 Published at **ECAI 2025** — *MLOps-Driven Automation of Regulatory Documentation for AI-Based Medical Software*
 - 🌍 Based in **Bari, Italy** · Open to relocation
-- 💡 Interested in **ML Engineering**, **Computer Vision**, **NLP** and **AI for healthcare**
-- 📚 Experienced in **technical writing** and presenting complex topics to diverse audiences
+- 💡 Interested in **ML Engineering**, **Computer Vision**, **MLOps** and **AI for healthcare**
 
 ---
 ## Tech Stack
